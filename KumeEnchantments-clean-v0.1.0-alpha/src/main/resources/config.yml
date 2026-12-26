@@ -1,0 +1,5 @@
+# Configuración principal de Küme Enchantments
+debug: false
+storage:
+  type: sqlite
+  file: kume.db

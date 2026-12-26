@@ -1,0 +1,14 @@
+# Rarezas base de Küme Enchantments
+rarities:
+  common:
+    display: "<gray>Común"
+    weight: 60
+  rare:
+    display: "<aqua>Raro"
+    weight: 25
+  epic:
+    display: "<light_purple>Épico"
+    weight: 10
+  legendary:
+    display: "<gold>Legendario"
+    weight: 5

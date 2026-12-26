@@ -1,0 +1,6 @@
+name: KumeEnchantments
+version: "0.1.0-alpha"
+main: cl.proyectocalix.kume.KumeEnchantmentsPlugin
+api-version: "1.21"
+author: ProyectoCalix
+description: Motor modular de encantamientos personalizados para Paper.
